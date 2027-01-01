@@ -1,6 +1,6 @@
 # Income Tax Statement
 
-A bilingual, offline Android income tax calculator. The Android app bundles `index.html` locally in a WebView; it does not need an internet connection. Income entries and language preference are stored on the device. The PDF action opens Android's print-to-PDF sheet and formats the statement as tables.
+A bilingual, offline Android income tax calculator. The Android app bundles `index.html` locally in a WebView; it does not need an internet connection. Income entries and language preference are stored on the device. PDF export creates a table-formatted PDF and saves it directly in Downloads (Android 10 and later); older Android versions ask where to save the file.
 
 ## Build the APK
 
